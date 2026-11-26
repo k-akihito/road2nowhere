@@ -1,4 +1,4 @@
 
-$("div.post div.title").on("click", function() {
+$("div.archive div.title").on("click", function() {
     $(this).parent().find('.body').slideToggle();
 });
